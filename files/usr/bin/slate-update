@@ -1,5 +1,5 @@
 #!/bin/sh
-HOMEBREW_NO_ASK=1 brew upgrade
+HOMEBREW_NO_ASK=1 brew upgrade --fetch-HEAD
 flatpak update -y
 slate-bootc-upgrade
 exec slate-shell
